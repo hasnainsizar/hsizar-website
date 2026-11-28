@@ -363,12 +363,48 @@
       <div class="projects-header reveal">
         <span class="section-label">What I've Built</span>
         <h2 class="section-title" style="margin-top:16px">Selected <span class="accent">Projects</span></h2>
-        <p>Seven end-to-end systems. Each card shows real output, and each repo ships with tests and documented
+        <p>Eight end-to-end systems. Each card shows real output, and each repo ships with tests and documented
           tradeoffs.</p>
         <div class="proj-divider"></div>
       </div>
 
       <div class="project-grid stagger">
+
+        <!-- Room-Sentinel -->
+        <div class="project-card card">
+          <div class="project-img">
+            <img src="website-images/room-sentinel.png"
+              alt="Room-Sentinel app recommending how many extra rooms City Hotel should sell on May 12, 2017, with a chart of rooms booked vs expected to show"
+              width="1200" height="750" loading="lazy" />
+            <span class="project-tag">ML + LLM Agent</span>
+            <div class="project-overlay">
+              <a class="overlay-btn" href="https://github.com/hasnainsizar/Room-Sentinel" target="_blank"
+                rel="noopener" aria-label="Room-Sentinel on GitHub" title="View on GitHub"><i
+                  class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Room-Sentinel: Hotel Cancellation &amp; Overbooking AI Assistant</h3>
+            <p>An end-to-end machine learning and AI project on AWS that predicts hotel cancellations, recommends how
+              many extra rooms to sell, and answers questions through a Claude-powered agent. Built a LightGBM model
+              to predict hotel cancellations on 119K bookings, using a time-based train/test split, probability
+              calibration, and SHAP explanations (ROC AUC 0.826 vs 0.811 baseline).</p>
+            <div class="project-chips">
+              <span class="project-chip">Python</span>
+              <span class="project-chip">SQL</span>
+              <span class="project-chip">AWS S3</span>
+              <span class="project-chip">Athena</span>
+              <span class="project-chip">LightGBM</span>
+              <span class="project-chip">scikit-learn</span>
+              <span class="project-chip">SHAP</span>
+              <span class="project-chip">MLflow</span>
+              <span class="project-chip">Claude API</span>
+              <span class="project-chip">LLM Agents</span>
+              <span class="project-chip">RAG</span>
+              <span class="project-chip">Streamlit</span>
+            </div>
+          </div>
+        </div>
 
         <!-- Hotel Revenue Analytics -->
         <div class="project-card card">
