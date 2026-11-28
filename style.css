@@ -215,6 +215,13 @@ span {
   transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
 }
 
+/* Covers every child, so a 7th+ card is never stuck invisible; the first six get staggered delays */
+.stagger.visible>* {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.35s;
+}
+
 .stagger.visible>*:nth-child(1) {
   opacity: 1;
   transform: translateY(0);
